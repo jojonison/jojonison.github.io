@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 200px 1fr 200px;
+    gap: 16px;
+    min-height: 100vh;
+}
+
+.sidebar-left {
+    background: blue;
+}
+
+main {
+    background: purple;
+}
+
+.sidebar-right {
+    background: red;
+}
